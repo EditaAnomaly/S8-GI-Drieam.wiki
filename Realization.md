@@ -1,1 +1,5 @@
-explanation
+The Development and deployment phase is the longest part of the internship. The student got a chance to implement their ideas and over the course of internship the assignment even grew in its priority. Due to ongoing tenders with various universities and schools the My Evidence page became a dealbreaker feature. 
+
+Once the designs were approved, a refinement session was organized with both mentors to help split it into smaller tasks that would be more manageable for a beginner developer (in Ruby and React Typescript). Zenhub integration with GitHub was used to manage the tickets and the student made their own epics and issues. First few sprints the student did a lot of peer programming to help learn the basics. Later refinements and issues were mostly student led and initiated. Each ticket is review by another developer, this is a common practice within the company. 
+
+Overall, the development was gradual, starting from basics and adding complexity as it progressed. Every few sprint the features were refined, and a set of new tickets were created in communication with Scrum Master, PO and mentors. Last but not least, student did some practice courses of Ruby, Ruby on Rails framework, React framework, typescript and JavaScript during the whole internship to practice their skills too.
