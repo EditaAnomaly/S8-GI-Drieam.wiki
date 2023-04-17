@@ -15,3 +15,5 @@ Based on relevant analysis, advising on suitable user interaction and technologi
  
 #### 💼 [Management](https://github.com/EditaAnomaly/S8-GI-Drieam/wiki/Management)
 Continuously applying methodologies to manage a development process and assure its quality in direct communication with all stakeholders.
+
+![image](https://user-images.githubusercontent.com/102149932/232521061-af02c736-819e-4951-b47c-ccb6915bb70d.png)
