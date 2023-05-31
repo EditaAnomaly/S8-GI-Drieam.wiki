@@ -8,4 +8,4 @@ Next step was to have extensive talks with the Product Owner (PO) and the lead U
 ![image](https://github.com/EditaAnomaly/S8-GI-Drieam/assets/102149932/fb8334e3-8993-4f37-8225-9b2292d419db)
 Double Diamond model of Design thinking representing iterations of improving the Evidence Section
 
-Thus, concluding the design phase for now. Though, some modifications may still occur during the implementation phase. The feedback from PO (Pieter) and UX designer (Elise) received in this phase is stored in the Manage part of the repository under the [Feedback](https://github.com/EditaAnomaly/S8-GI-Drieam/tree/main/Project%20documentation/5.%20Manage/Feedback) folder.
+Thus, concluding the design phase for now. Though, some modifications may still occur during the [Implementation Phase](https://github.com/EditaAnomaly/S8-GI-Drieam/wiki/Realization). The feedback from PO (Pieter) and UX designer (Elise) received in this phase is stored in the Manage part of the repository under the [Feedback](https://github.com/EditaAnomaly/S8-GI-Drieam/tree/main/Project%20documentation/5.%20Manage/Feedback) folder.
