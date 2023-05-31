@@ -4,4 +4,4 @@ The student organized and led the [First Company Visit](https://github.com/Edita
 
 Lastly, the reflection of the process is included in the [Graduation Internship Project Report](https://github.com/EditaAnomaly/S8-GI-Drieam/blob/main/Project%20documentation/4.%20Advice/Internship%20report%20draft.docx).
 
-_"The internship helped me grow a lot and understand better what I like and what I don't. Next to building something useful and meaningful for my peers and colleagues, it was also a personal eye opening experience. It helped me decided better for my future." - Edita_
+_"The internship helped me grow and understand better what I like and what I don't. Next to building something useful and meaningful for my peers and colleagues, it was also a personal eye opening experience. It helped me decided better for my future." - Edita_
