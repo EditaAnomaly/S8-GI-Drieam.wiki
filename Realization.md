@@ -3,3 +3,10 @@ The Development and deployment phase is the longest part of the internship. It i
 Once the designs were approved, a refinement session was organized with both mentors to help split it into smaller tasks that would be more manageable for a beginner developer (in Ruby and React Typescript). Zenhub integration with GitHub was used to manage the tickets and the student made their own epics and issues. The refinement sessions are documented internally, however, student took [Refinement notes](https://github.com/EditaAnomaly/S8-GI-Drieam/blob/main/Project%20documentation/3.%20Realization/Refinement%20notes.docx) to help view own progress. To keep better track of issues and speed at witch the student implements them the [Issues estimates](https://github.com/EditaAnomaly/S8-GI-Drieam/blob/main/Project%20documentation/3.%20Realization/Issue%20estimates.xlsx) file was created. First few sprints the student did a lot of peer programming to help learn the basics. Later refinements and issues were mostly student led and initiated. Each ticket is review by another developer, this is a common practice within the company. 
 
 Overall, the development was gradual, starting from basics and adding complexity as it progressed. Every few sprint the features were refined, and a set of new tickets were created in communication with the Scrum Master, PO and mentors. Last but not least, student did some [practice courses](https://github.com/EditaAnomaly/S8-GI-Drieam/tree/main/Practice%20Courses) of Ruby, Ruby on Rails framework, React framework, typescript and JavaScript during the whole internship to practice their skills too.
+
+Due to limited time to implement the designs, the student focused on making the table functional, so that it could replace the old list. The core requirements are implemented there, the dashboard remains as a recommendation to the company for further improving the evidence page. 
+
+![image](https://github.com/EditaAnomaly/S8-GI-Drieam/assets/102149932/663e9c40-1bbc-47f4-90a6-104c3a62e826)  
+The table implemented in production environment (as of 1/06/2023).
+
+
