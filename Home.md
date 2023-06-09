@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/102149932/232521061-af02c736-819e-4951-b47c-ccb6915bb70d.png)
+<img src="https://user-images.githubusercontent.com/102149932/232521061-af02c736-819e-4951-b47c-ccb6915bb70d.png" width="650" height="630">
 
 This repository is meant to hold all related files for a User Interaction Graduation Internship.
 Below are the general sections referring to 5 core phases of the internship project, they also align with the repository contents.
