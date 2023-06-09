@@ -1,5 +1,3 @@
-<img src="https://user-images.githubusercontent.com/102149932/232521061-af02c736-819e-4951-b47c-ccb6915bb70d.png" width="550" height="567">
-
 This repository is meant to hold all related files for a User Interaction Graduation Internship.
 Below are the general sections referring to 5 core phases of the internship project, they also align with the repository contents.
 
@@ -18,3 +16,4 @@ Based on relevant analysis, advising on suitable user interaction and technologi
 #### 💼 [Management](https://github.com/EditaAnomaly/S8-GI-Drieam/wiki/5.-Management)
 Continuously applying methodologies to manage a development process and assure its quality in direct communication with all stakeholders. The final section holds all the documents that are part of the general project management process, like meeting notes, pitches and presentations.
 
+<img src="https://user-images.githubusercontent.com/102149932/232521061-af02c736-819e-4951-b47c-ccb6915bb70d.png" width="550" height="567">
